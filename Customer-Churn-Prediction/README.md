@@ -1,6 +1,6 @@
 # Telco Customer Churn Prediction
 
-An end-to-end, CPU-friendly machine learning project that estimates which IBM Telco customers may churn. It demonstrates data checks, exploratory analysis, leakage-safe preprocessing, stratified validation, model comparison, held-out evaluation, reusable predictions, and a Streamlit dashboard. No performance result is claimed until you train it locally.
+This project focuses on predicting customer churn in the telecommunications industry. I built a machine learning application using Python and Streamlit that analyzes customer information, identifies churn patterns, and estimates the likelihood of a customer leaving the service.
 
 ## Problem and objectives
 
