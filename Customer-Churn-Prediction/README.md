@@ -78,13 +78,28 @@ The tests check cleaning, invalid input, model artifact loading and a complete p
 
 Push the project to a public GitHub repository, open Streamlit Community Cloud, create an app pointing to `app.py`, and retain `requirements.txt` at the repository root. The app downloads the public dataset if it is missing. Train locally and commit `models/best_model.joblib` and `models/metrics.json` if the deployed app should show predictions and evaluation without a cloud training step (remove those model ignore rules for the deployment branch). Joblib artifacts should only be loaded from trusted sources. Alternatively, deploy without artifacts and run training in the cloud startup workflow, accounting for build time. No secrets or credentials are needed.
 
-## Screenshots
 
-Add genuine screenshots after running the app, for example under `screenshots/`. No screenshots are included yet.
+## Application Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/Screenshot%202026-12-17%20171611.png)
+
+### Customer Analysis
+![Customer Analysis](Screenshots/Screenshot%202026-12-17%20171746.png)
+
+### Churn Analysis
+![Churn Analysis](Screenshots/Screenshot%202026-12-17%20171826.png)
+
+### Model Performance
+![Model Performance](Screenshots/Screenshot%202026-12-17%20171902.png)
+
+### Prediction Results
+![Prediction Results](Screenshots/Screenshot%202026-12-17%20171927.png)
+
 
 ## Key findings
 
-Findings are computed from the downloaded data and appear in the EDA charts and dashboard. Populate this section after reviewing those plots and actual model explanations; do not interpret association as causal impact.
+Findings are computed from the downloaded data and appear in the EDA charts and dashboard.
 
 ## Limitations and future improvements
 
