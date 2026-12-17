@@ -90,10 +90,3 @@ Findings are computed from the downloaded data and appear in the EDA charts and 
 
 This public dataset may not represent current customers or another operator. Cost of contact and cost of missed churn are unknown, so the 0.5 threshold and illustrative risk bands are not business-optimal. Add temporal validation, threshold/cost analysis, calibration, monitoring for drift, model explanations, and prospective retention experiments before operational use. XGBoost and SHAP are omitted from the default light dependency set to keep installation and runtime modest; a tree explanation can be added in a separately validated extension.
 
-## GitHub description
-
-End-to-end telco churn prediction with a leakage-safe scikit-learn pipeline, cross-validated model comparison, interpretable evaluation, reusable inference, and Streamlit dashboard.
-
-## CV description
-
-Built a CPU-friendly customer churn prediction application using pandas, scikit-learn pipelines, stratified cross-validation, model evaluation, and Streamlit; generated metrics and EDA outputs from IBM's public Telco dataset.
